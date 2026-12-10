@@ -91,9 +91,9 @@
 
 ## 当前数据版本
 
-- Zotero 10.0.7
-- Better BibTeX for Zotero 9.0.76
-- 群组文库最后修改于 2026-10-20 14:26:56 +08:00
+- Zotero 10.0.8
+- Better BibTeX for Zotero 9.0.77
+- 群组文库最后修改于 2026-12-03 12:43:20 +08:00
 
 <details>
 <summary>检查更新</summary>
