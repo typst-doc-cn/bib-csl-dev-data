@@ -1507,6 +1507,7 @@
 			]
 		},
 		"language": "zh-CN",
+		"note": "issued: 1865（清同治四年）",
 		"publisher": "湘乡曾国荃",
 		"publisher-place": "金陵",
 		"title": "宋论",
@@ -1738,13 +1739,13 @@
 	{
 		"id": "gbt7714.8.3.2:2",
 		"citation-key": "gbt7714.8.3.2:2",
-		"container-title": "船山全书",
-		"edition": "修订版",
-		"editor": [
+		"container-author": [
 			{
 				"literal": "王夫之"
 			}
 		],
+		"container-title": "船山全书",
+		"edition": "修订版",
 		"ISBN": "978-7-80761-535-4",
 		"issued": {
 			"date-parts": [
@@ -1898,7 +1899,7 @@
 			]
 		},
 		"language": "zh-CN",
-		"note": "type: periodical\nissued: 1984/..\ntex.entrytype: periodical",
+		"note": "type: periodical\nissued: 1984/\ntex.entrytype: periodical",
 		"publisher": "中华医学会湖北分会",
 		"publisher-place": "武汉",
 		"title": "临床内科杂志",
@@ -1945,7 +1946,7 @@
 			]
 		},
 		"language": "en-US",
-		"note": "type: periodical\nissued: 1883/..\ntex.entrytype: periodical",
+		"note": "type: periodical\nissued: 1883/\ntex.entrytype: periodical",
 		"publisher": "American Association for the Advancement of Science",
 		"publisher-place": "Washington, D.C.",
 		"title": "Science",
@@ -1972,10 +1973,10 @@
 			]
 		},
 		"language": "en-US",
-		"note": "type: periodical\nissued: 1979/..\ntex.entrytype: periodical",
+		"note": "type: periodical\nissued: 1979/\ntex.entrytype: periodical",
 		"publisher": "Taylor & Francis",
 		"publisher-place": "Philadelphia",
-		"title": "Public library quarterly",
+		"title": "Public Library Quarterly",
 		"type": "book",
 		"URL": "http://www.tandfonline.com/journals/wplq20",
 		"volume": "1979，1（1）-"
@@ -3532,7 +3533,7 @@
 			]
 		},
 		"language": "zh-CN",
-		"note": "jurisdiction: 中国\ntex.holder: 邓一刚\ntex.number: CN200610171314.3",
+		"note": "jurisdiction: 中国\nassignee: 邓一刚",
 		"number": "CN101106276A",
 		"page": "8-9",
 		"submitted": {
@@ -3591,7 +3592,7 @@
 			]
 		},
 		"language": "zh-CN",
-		"note": "jurisdiction: 中国\ntex.holder: 西安电子科技大学\ntex.number: CN01128777.2",
+		"note": "jurisdiction: 中国\nassignee: 西安电子科技大学",
 		"number": "CN1338652A",
 		"submitted": {
 			"date-parts": [
@@ -3646,7 +3647,7 @@
 			]
 		},
 		"language": "ja-JP",
-		"note": "jurisdiction: JP\ntex.holder: 中国科学院苏州生物医学工程技术研究所\ntex.number: JP2021578120A",
+		"note": "jurisdiction: JP\nassignee: 中国科学院苏州生物医学工程技术研究所",
 		"number": "JP2022539784A",
 		"submitted": {
 			"date-parts": [
@@ -3702,7 +3703,7 @@
 			]
 		},
 		"language": "en-US",
-		"note": "jurisdiction: AU\ntex.holder: Trisco ICAP Pty Ltd\ntex.number: AU2022228203A",
+		"note": "jurisdiction: AU\nassignee: Trisco ICAP Pty Ltd",
 		"number": "AU2022228203A1",
 		"submitted": {
 			"date-parts": [
@@ -5051,6 +5052,7 @@
 			]
 		},
 		"language": "zh-CN",
+		"note": "issued: 1865（清同治四年）",
 		"publisher": "湘乡曾国荃",
 		"publisher-place": "金陵",
 		"title": "宋论",
@@ -5741,13 +5743,13 @@
 	{
 		"id": "gbt7714.b.2:2",
 		"citation-key": "gbt7714.b.2:2",
-		"container-title": "船山全书",
-		"edition": "修订版",
-		"editor": [
+		"container-author": [
 			{
 				"literal": "王夫之"
 			}
 		],
+		"container-title": "船山全书",
+		"edition": "修订版",
 		"ISBN": "978-7-80761-535-4",
 		"issued": {
 			"date-parts": [
@@ -6076,7 +6078,7 @@
 			]
 		},
 		"language": "zh-CN",
-		"note": "type: periodical\nissued: 1984/..\ntex.entrytype: periodical",
+		"note": "type: periodical\nissued: 1984/\ntex.entrytype: periodical",
 		"publisher": "中华医学会湖北分会",
 		"publisher-place": "武汉",
 		"title": "临床内科杂志",
@@ -6123,7 +6125,7 @@
 			]
 		},
 		"language": "en-US",
-		"note": "type: periodical\nissued: 1883/..\ntex.entrytype: periodical",
+		"note": "type: periodical\nissued: 1883/\ntex.entrytype: periodical",
 		"publisher": "American Association for the Advancement of Science",
 		"publisher-place": "Washington, D.C.",
 		"title": "Science",
@@ -6150,10 +6152,10 @@
 			]
 		},
 		"language": "en-US",
-		"note": "type: periodical\nissued: 1979/..\ntex.entrytype: periodical",
+		"note": "type: periodical\nissued: 1979/\ntex.entrytype: periodical",
 		"publisher": "Taylor & Francis",
 		"publisher-place": "Philadelphia",
-		"title": "Public library quarterly",
+		"title": "Public Library Quarterly",
 		"type": "book",
 		"URL": "http://www.tandfonline.com/journals/wplq20",
 		"volume": "1979，1（1）-"
@@ -8258,7 +8260,7 @@
 			]
 		},
 		"language": "zh-CN",
-		"note": "jurisdiction: 中国\ntex.holder: 邓一刚\ntex.number: CN200610171314.3",
+		"note": "jurisdiction: 中国\nassignee: 邓一刚",
 		"number": "CN101106276A",
 		"page": "8-9",
 		"submitted": {
@@ -8299,7 +8301,7 @@
 			]
 		},
 		"language": "zh-CN",
-		"note": "jurisdiction: 中国\ntex.holder: 张凯军\ntex.number: CN201220158825.2",
+		"note": "jurisdiction: 中国\nassignee: 张凯军",
 		"number": "CN202827616U",
 		"submitted": {
 			"date-parts": [
@@ -8348,7 +8350,7 @@
 			]
 		},
 		"language": "zh-CN",
-		"note": "jurisdiction: 中国\ntex.holder: 李华 and 王昊 and 康佐\ntex.number: CN202222658126.0",
+		"note": "jurisdiction: 中国\nassignee: 李华，王昊，康佐",
 		"number": "CN218214474U",
 		"submitted": {
 			"date-parts": [
@@ -8407,7 +8409,7 @@
 			]
 		},
 		"language": "zh-CN",
-		"note": "jurisdiction: 中国\ntex.holder: 西安电子科技大学\ntex.number: CN01128777.2",
+		"note": "jurisdiction: 中国\nassignee: 西安电子科技大学",
 		"number": "CN1338652A",
 		"submitted": {
 			"date-parts": [
@@ -8451,7 +8453,7 @@
 			]
 		},
 		"language": "zh-CN",
-		"note": "jurisdiction: 中国\ntex.holder: 河北绿洲生态环境科技有限公司\ntex.number: CN01129210.5",
+		"note": "jurisdiction: 中国\nassignee: 河北绿洲生态环境科技有限公司",
 		"number": "CN1318281A",
 		"submitted": {
 			"date-parts": [
@@ -8506,7 +8508,7 @@
 			]
 		},
 		"language": "ja-JP",
-		"note": "jurisdiction: JP\ntex.holder: 中国科学院苏州生物医学工程技术研究所\ntex.number: JP2021578120A",
+		"note": "jurisdiction: JP\nassignee: 中国科学院苏州生物医学工程技术研究所",
 		"number": "JP2022539784A",
 		"submitted": {
 			"date-parts": [
@@ -8563,7 +8565,7 @@
 			]
 		},
 		"language": "en-US",
-		"note": "jurisdiction: U.S.\ntex.holder: IBM\ntex.number: US89404301A",
+		"note": "jurisdiction: U.S.\nassignee: IBM",
 		"number": "US2002061118A1",
 		"submitted": {
 			"date-parts": [
@@ -8619,7 +8621,7 @@
 			]
 		},
 		"language": "en-US",
-		"note": "jurisdiction: AU\ntex.holder: Trisco ICAP Pty Ltd\ntex.number: AU2022228203A",
+		"note": "jurisdiction: AU\nassignee: Trisco ICAP Pty Ltd",
 		"number": "AU2022228203A1",
 		"submitted": {
 			"date-parts": [

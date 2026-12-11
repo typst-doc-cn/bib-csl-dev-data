@@ -1720,13 +1720,13 @@
 	{
 		"id": "gbt7714.8.3.2:2",
 		"citation-key": "gbt7714.8.3.2:2",
-		"container-title": "船山全书",
-		"edition": "修订版",
-		"editor": [
+		"container-author": [
 			{
 				"literal": "王夫之"
 			}
 		],
+		"container-title": "船山全书",
+		"edition": "修订版",
 		"ISBN": "978-7-80761-535-4",
 		"issued": {
 			"date-parts": [
@@ -1873,7 +1873,14 @@
 			}
 		],
 		"issued": {
-			"literal": "1984/.."
+			"date-parts": [
+				[
+					"1984"
+				],
+				[
+					0
+				]
+			]
 		},
 		"language": "zh-CN",
 		"publisher": "中华医学会湖北分会",
@@ -1916,7 +1923,14 @@
 			}
 		],
 		"issued": {
-			"literal": "1883/.."
+			"date-parts": [
+				[
+					"1883"
+				],
+				[
+					0
+				]
+			]
 		},
 		"language": "en-US",
 		"publisher": "American Association for the Advancement of Science",
@@ -1938,12 +1952,19 @@
 		},
 		"citation-key": "gbt7714.8.4.2:4",
 		"issued": {
-			"literal": "1979/.."
+			"date-parts": [
+				[
+					"1979"
+				],
+				[
+					0
+				]
+			]
 		},
 		"language": "en-US",
 		"publisher": "Taylor & Francis",
 		"publisher-place": "Philadelphia",
-		"title": "Public library quarterly",
+		"title": "Public Library Quarterly",
 		"type": "periodical",
 		"URL": "http://www.tandfonline.com/journals/wplq20",
 		"volume": "1979，1（1）-"
@@ -5699,13 +5720,13 @@
 	{
 		"id": "gbt7714.b.2:2",
 		"citation-key": "gbt7714.b.2:2",
-		"container-title": "船山全书",
-		"edition": "修订版",
-		"editor": [
+		"container-author": [
 			{
 				"literal": "王夫之"
 			}
 		],
+		"container-title": "船山全书",
+		"edition": "修订版",
 		"ISBN": "978-7-80761-535-4",
 		"issued": {
 			"date-parts": [
@@ -6027,7 +6048,14 @@
 			}
 		],
 		"issued": {
-			"literal": "1984/.."
+			"date-parts": [
+				[
+					"1984"
+				],
+				[
+					0
+				]
+			]
 		},
 		"language": "zh-CN",
 		"publisher": "中华医学会湖北分会",
@@ -6070,7 +6098,14 @@
 			}
 		],
 		"issued": {
-			"literal": "1883/.."
+			"date-parts": [
+				[
+					"1883"
+				],
+				[
+					0
+				]
+			]
 		},
 		"language": "en-US",
 		"publisher": "American Association for the Advancement of Science",
@@ -6092,12 +6127,19 @@
 		},
 		"citation-key": "gbt7714.b.3:4",
 		"issued": {
-			"literal": "1979/.."
+			"date-parts": [
+				[
+					"1979"
+				],
+				[
+					0
+				]
+			]
 		},
 		"language": "en-US",
 		"publisher": "Taylor & Francis",
 		"publisher-place": "Philadelphia",
-		"title": "Public library quarterly",
+		"title": "Public Library Quarterly",
 		"type": "periodical",
 		"URL": "http://www.tandfonline.com/journals/wplq20",
 		"volume": "1979，1（1）-"
