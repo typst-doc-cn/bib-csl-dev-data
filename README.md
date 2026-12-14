@@ -41,6 +41,8 @@
 
   <details><summary>导出所用 Better BibTeX for Zotero 设置</summary>
 
+  <!-- NOTE: 运行`nu scripts/export-from-zotero.nu`导出时，脚本调用 API 的参数会覆盖 Zotero 界面中的设置 -->
+
   [导出 | Export](https://retorque.re/zotero-better-bibtex/preferences/export/)
 
   - 字段 | Fields
@@ -91,7 +93,11 @@
 
 ## 当前数据版本
 
+<!-- NOTE: 运行`nu scripts/export-from-zotero.nu versions`可获取下列版本 -->
+
 - Zotero 10.0.10
+  - BibLaTeX 转换器 2026-12-11 17:15:00Z
+  - CSL JSON 转换器 2022-09-20 13:32:25Z
 - Better BibTeX for Zotero 9.0.81
 - 群组文库最后修改于 2026-12-03 12:43:20 +08:00
 
